@@ -1,6 +1,17 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+<a name="Unreleased"></a>
+## Unreleased
+
+### Changed
+* **Minecraft 26.2 and 26.3 map to their own frozen branches, and 26.4 to `master-26`.** The mod's
+  `master-26` moved on to 26.4, and the 26.2 and 26.3 lines now live on `master-26.2` and
+  `master-26.3`. Which build a project gets was already right, because artifacts are named by
+  Minecraft version rather than branch; what was wrong is what the CLI said about it: `doctor`
+  reported a 26.3 project's build as coming from `master-26`, and the unsupported-version message
+  listed `master-26` as 26.2.
+
 <a name="v0.9.0"></a>
 ## [v0.9.0](https://github.com/CyclopsMC/clientdevbridge-cli/compare/v0.8.0...v0.9.0) - 2026-09-20
 

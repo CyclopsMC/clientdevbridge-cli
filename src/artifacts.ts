@@ -38,12 +38,16 @@ export function releasesMavenUrl(): string {
   return override === undefined || override.length === 0 ? RELEASES_MAVEN_URL : override;
 }
 
-// Order matters: the first matching line wins, so the LTS lines are listed before the trunk one.
-// The LTS branch tracks a specific point release (26.1.x); the trunk branch is everything newer.
+// Order matters: the first matching line wins, so the LTS and frozen lines are listed before the
+// trunk one. The LTS branch tracks a specific point release (26.1.x). A frozen line is a version
+// the trunk has moved past: it keeps its own branch, and its builds keep resolving, but it takes no
+// further changes. The trunk branch is everything newer.
 export const ARTIFACT_LINES: readonly ArtifactLine[] = [
   { branch: 'master-1.21-lts', minecraftVersions: ['1.21.1'], matches: /^1\.21(\.1)?$/ },
   { branch: 'master-26-lts', minecraftVersions: ['26.1.2'], matches: /^26\.1(\.\d+)?$/ },
-  { branch: 'master-26', minecraftVersions: ['26.2'], matches: /^26\./ },
+  { branch: 'master-26.2', minecraftVersions: ['26.2'], matches: /^26\.2(\.\d+)?$/ },
+  { branch: 'master-26.3', minecraftVersions: ['26.3'], matches: /^26\.3(\.\d+)?$/ },
+  { branch: 'master-26', minecraftVersions: ['26.4'], matches: /^26\./ },
 ];
 
 /** The first Minecraft that renders through SDL instead of GLFW. */
