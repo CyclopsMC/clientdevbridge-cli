@@ -10,6 +10,7 @@ describe('artifact resolution', () => {
   it('maps the 26 LTS point releases to the LTS branch, and anything newer to the trunk one', () => {
     expect(findLine('26.1.2')?.branch).toBe('master-26-lts');
     expect(findLine('26.1')?.branch).toBe('master-26-lts');
+    expect(findLine('26.4.1')?.branch).toBe('master-26');
     expect(findLine('26.4')?.branch).toBe('master-26');
     expect(findLine('26.5')?.branch).toBe('master-26');
   });

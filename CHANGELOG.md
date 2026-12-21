@@ -11,6 +11,10 @@ All notable changes to this project will be documented in this file.
   Minecraft version rather than branch; what was wrong is what the CLI said about it: `doctor`
   reported a 26.3 project's build as coming from `master-26`, and the unsupported-version message
   listed `master-26` as 26.2.
+* **`master-26` is listed as Minecraft 26.4.1.** The mod's trunk moved to the 26.4.1 point
+  release. A 26.4.1 project already resolved to it, and its build is named by Minecraft version, so
+  only the unsupported-version message changes. A project still on 26.4 keeps getting the last 26.4
+  build.
 
 <a name="v0.9.0"></a>
 ## [v0.9.0](https://github.com/CyclopsMC/clientdevbridge-cli/compare/v0.8.0...v0.9.0) - 2026-09-20

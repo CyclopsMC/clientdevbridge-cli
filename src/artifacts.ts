@@ -47,7 +47,7 @@ export const ARTIFACT_LINES: readonly ArtifactLine[] = [
   { branch: 'master-26-lts', minecraftVersions: ['26.1.2'], matches: /^26\.1(\.\d+)?$/ },
   { branch: 'master-26.2', minecraftVersions: ['26.2'], matches: /^26\.2(\.\d+)?$/ },
   { branch: 'master-26.3', minecraftVersions: ['26.3'], matches: /^26\.3(\.\d+)?$/ },
-  { branch: 'master-26', minecraftVersions: ['26.4'], matches: /^26\./ },
+  { branch: 'master-26', minecraftVersions: ['26.4.1'], matches: /^26\./ },
 ];
 
 /** The first Minecraft that renders through SDL instead of GLFW. */
